@@ -1,0 +1,17 @@
+{
+  "name": "sql-prisma-drizzle-orm-hygiene",
+  "displayName": "Preventing ORM N+1 Queries and Connection Bloat in Prisma/Drizzle (Ngăn chặn Truy vấn N+1 và Phình Kết nối trong Prisma và Drizzle ORM)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-prisma-drizzle-orm-hygiene",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Preventing ORM N+1 Queries and Connection Bloat in Prisma/Drizzle | Ngăn chặn Truy vấn N+1 và Phình Kết nối trong Prisma và Drizzle ORM - Kiểm tra và tái cấu trúc tầng truy cập dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-prisma-drizzle-orm-hygiene (Ngăn chặn Truy vấn N+1 và Phình Kết nối trong Prisma và Drizzle ORM) to my current task",
+    "Validate inputs and checklist for sql-prisma-drizzle-orm-hygiene"
+  ]
+}
